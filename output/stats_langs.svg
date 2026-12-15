@@ -177,17 +177,17 @@ div.ellipsis {
       <h2>Languages Used (By File Size)</h2>
       <div>
         <span class="progress">
-          <span class="progress-item" style="--final-width: 50.917681314090714%; --color: #00B4AB; --delay: 0.85s;"></span>
-          <span class="progress-item" style="--final-width: 10.511616549694521%; --color: #e34c26; --delay: 1.05s;"></span>
-          <span class="progress-item" style="--final-width: 9.523406005985827%; --color: #dea584; --delay: 1.26s;"></span>
-          <span class="progress-item" style="--final-width: 6.858465666811103%; --color: #f1e05a; --delay: 1.46s;"></span>
-          <span class="progress-item" style="--final-width: 6.803950745724761%; --color: #A97BFF; --delay: 1.67s;"></span>
-          <span class="progress-item" style="--final-width: 6.541705344028828%; --color: #555555; --delay: 1.88s;"></span>
-          <span class="progress-item" style="--final-width: 3.1666517398073872%; --color: #3178c6; --delay: 2.08s;"></span>
-          <span class="progress-item" style="--final-width: 2.0986360412080654%; --color: #f34b7d; --delay: 2.28s;"></span>
-          <span class="progress-item" style="--final-width: 0.958617678211287%; --color: #663399; --delay: 2.49s;"></span>
-          <span class="progress-item" style="--final-width: 0.6123958790202192%; --color: #6E4C13; --delay: 2.69s;"></span>
-          <span class="progress-item" style="--final-width: 0.4309951942347277%; --color: #F05138; --delay: 2.90s;"></span>
+          <span class="progress-item" style="--final-width: 50.92080769186686%; --color: #00B4AB; --delay: 0.85s;"></span>
+          <span class="progress-item" style="--final-width: 10.509356110474403%; --color: #e34c26; --delay: 1.05s;"></span>
+          <span class="progress-item" style="--final-width: 9.521358073553811%; --color: #dea584; --delay: 1.26s;"></span>
+          <span class="progress-item" style="--final-width: 6.856990808523626%; --color: #f1e05a; --delay: 1.46s;"></span>
+          <span class="progress-item" style="--final-width: 6.809915993447202%; --color: #A97BFF; --delay: 1.67s;"></span>
+          <span class="progress-item" style="--final-width: 6.540298602519928%; --color: #555555; --delay: 1.88s;"></span>
+          <span class="progress-item" style="--final-width: 3.1659707766315255%; --color: #3178c6; --delay: 2.08s;"></span>
+          <span class="progress-item" style="--final-width: 2.0981847462817447%; --color: #f34b7d; --delay: 2.28s;"></span>
+          <span class="progress-item" style="--final-width: 0.9584115351326573%; --color: #663399; --delay: 2.49s;"></span>
+          <span class="progress-item" style="--final-width: 0.6122641881754636%; --color: #6E4C13; --delay: 2.69s;"></span>
+          <span class="progress-item" style="--final-width: 0.4309025121590331%; --color: #F05138; --delay: 2.90s;"></span>
           </span>
           </div>
           <ul>
@@ -229,7 +229,7 @@ div.ellipsis {
                   <path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path>
                 </svg>
                 <span class="lang">Kotlin</span>
-                <span class="percent">6.80%</span>
+                <span class="percent">6.81%</span>
               </li>
               <li style="--li-delay: 1.88s;">
                 <svg xmlns="http://www.w3.org/2000/svg" class="octicon" style="fill:#555555;"
