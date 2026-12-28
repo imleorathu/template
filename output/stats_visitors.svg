@@ -214,8 +214,8 @@
               <span style="margin-left: 10px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Muses</span>
             </div>
           </td>
-          <td class="unique-count" style="width: 130px; text-align: center;">16</td>
-          <td class="date-range" style="width: 120px; text-align: center;">13.12 - 26.12</td>
+          <td class="unique-count" style="width: 130px; text-align: center;">17</td>
+          <td class="date-range" style="width: 120px; text-align: center;">14.12 - 27.12</td>
         </tr>
           <tr class="repo-row" style="height: 50px; animation-delay: 2.9s;">
           <td class="repo-name" style="width: 186px; text-align: center;">
@@ -223,8 +223,8 @@
               <span style="margin-left: 10px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Podcasty</span>
             </div>
           </td>
-          <td class="unique-count" style="width: 130px; text-align: center;">2</td>
-          <td class="date-range" style="width: 120px; text-align: center;">13.12 - 26.12</td>
+          <td class="unique-count" style="width: 130px; text-align: center;">3</td>
+          <td class="date-range" style="width: 120px; text-align: center;">14.12 - 27.12</td>
         </tr>
         </tbody>
       </table>
